@@ -26,3 +26,8 @@ ERE | Effective range expansion or phase shifts in the continuum and infinite vo
     * What are the computational constraints?
 * [@ckoerber]Unitary limit for many-particles -> Bertsch parameter.
     * Benchmark HMC
+* What do we want to publish how and when?
+    * Tuning at unitarity (how to obtain unitarity)
+    * Tuning long-range potentials (how to consistently put things on the finite lattice)
+    * Computing the Bertsch parameter (applying unitarity in many-particle systems)
+    * Efimov physics -- excited states and volume scaling 
