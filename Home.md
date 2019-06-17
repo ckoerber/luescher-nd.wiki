@@ -15,7 +15,6 @@ ERE | Effective range expansion or phase shifts in the continuum and infinite vo
 
 # ToDo & Open Questions
 
-* [@ckoerber] Check that remaining residuals of the ERE for the unitary limit determined by dispersion Lüscher are related to finite volume -> repeat computations for larger volumes
 * Which arrow corresponds to dispersion Lüscher?
 * Why does dispersion Lüscher apparently improve the computed ERE but not for the separable potential?
 * How to map discrete phase shifts [O_h(UV)] to the ERE?
