@@ -20,14 +20,15 @@ ERE | Effective range expansion or phase shifts in the continuum and infinite vo
 * Why does dispersion Lüscher apparently improve the computed ERE but not for the separable potential?
 * How to map discrete phase shifts [O_h(UV)] to the ERE?
 * Try to go full circle with contact interaction
-* [@tluu] Are there unphysical bound states in presence of discretization?
 * Three-particle bound states at unitarity with the help of Ken at. el.?
     * Do we want to follow up on that?
     * What are the computational constraints?
-* [@ckoerber]Unitary limit for many-particles -> Bertsch parameter.
-    * Benchmark HMC
 * What do we want to publish how and when?
     * Tuning at unitarity (how to obtain unitarity)
     * Tuning long-range potentials (how to consistently put things on the finite lattice)
     * Computing the Bertsch parameter (applying unitarity in many-particle systems)
-    * Efimov physics -- excited states and volume scaling 
+    * Efimov physics -- excited states and volume scaling
+
+# Closed Questions
+* [@tluu] Are there unphysical bound states in presence of discretization?
+    * It seems like this is not the case.
